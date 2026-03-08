@@ -1,0 +1,7 @@
+{
+  "name": "ゴミ出しナビ (Garbage Navi)",
+  "description": "AIがゴミ出しカレンダーを解析し、収集日を通知するリマインダーアプリ",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
